@@ -1,0 +1,150 @@
+.cmp {
+  padding: 72px 0;
+  background: var(--white);
+}
+
+.cmp__table {
+  max-width: 760px;
+  margin: 0 auto;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  overflow: hidden;
+}
+
+.cmp__row {
+  display: grid;
+  grid-template-columns: 1.6fr 1fr 1fr;
+  align-items: center;
+}
+
+.cmp__cell {
+  padding: 20px 18px;
+  font-size: 15px;
+  text-align: center;
+  border-bottom: 1px solid var(--line);
+}
+
+.cmp__cell--feature {
+  text-align: left;
+  font-weight: 500;
+  color: var(--ink);
+}
+
+/* Highlighted middle column reads as the "Whistle" card */
+.cmp__cell--whistle {
+  background: var(--panel);
+}
+
+.cmp__row--head .cmp__cell {
+  font-family: var(--font-display);
+  font-weight: 600;
+  color: var(--ink);
+  background: var(--white);
+}
+
+.cmp__row--head .cmp__cell--whistle {
+  background: var(--panel);
+}
+
+.cmp__brand {
+  font-family: var(--font-display);
+  font-weight: 700;
+  color: var(--violet);
+  font-size: 18px;
+  letter-spacing: -0.5px;
+}
+
+/* Feature cell is the clickable toggle */
+.cmp__feature-btn {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  width: 100%;
+  background: none;
+  border: none;
+  border-bottom: 1px solid var(--line);
+  font: inherit;
+  font-weight: 500;
+  color: var(--ink);
+  text-align: left;
+}
+
+.cmp__feature-btn:hover {
+  color: var(--violet);
+}
+
+.cmp__feature-btn:focus-visible {
+  outline: 2px solid var(--violet);
+  outline-offset: -2px;
+}
+
+.cmp__chevron {
+  color: var(--muted);
+  font-size: 18px;
+  line-height: 1;
+  transition: transform 0.2s ease;
+}
+
+.cmp__chevron--open {
+  transform: rotate(180deg);
+}
+
+.cmp__value {
+  color: var(--muted);
+  font-size: 14px;
+}
+
+.cmp__icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 26px;
+  height: 26px;
+  border-radius: 50%;
+  color: #fff;
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.cmp__icon--yes {
+  background: var(--green);
+}
+
+.cmp__icon--no {
+  background: var(--red);
+}
+
+/* Expanded detail spans the full width below its row */
+.cmp__detail {
+  padding: 4px 18px 20px;
+  border-bottom: 1px solid var(--line);
+  background: var(--panel-2);
+}
+
+.cmp__detail p {
+  margin: 0;
+  font-size: 14px;
+  line-height: 1.6;
+  color: var(--muted);
+}
+
+/* Remove the doubled border on the very last visible element */
+.cmp__group:last-child .cmp__row .cmp__cell,
+.cmp__group:last-child .cmp__feature-btn,
+.cmp__group:last-child .cmp__detail {
+  border-bottom: none;
+}
+
+@media (max-width: 560px) {
+  .cmp {
+    padding: 48px 0;
+  }
+  .cmp__cell {
+    padding: 14px 10px;
+    font-size: 13px;
+  }
+  .cmp__row {
+    grid-template-columns: 1.4fr 1fr 1fr;
+  }
+}

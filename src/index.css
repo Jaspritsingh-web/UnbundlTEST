@@ -1,0 +1,75 @@
+/* ---- Design tokens (sampled from the Whistle Figma) ----
+   Tweak these with the Figma eyedropper to fine-tune the match. */
+:root {
+  --violet: #7a45c2;        /* brand / logo / "Got Questions?" */
+  --purple: #8b6fd4;        /* primary CTA */
+  --purple-soft: #b6a2dd;   /* secondary / lighter CTA */
+  --price: #6c2bd9;         /* price highlight */
+
+  --ink: #1a1a1e;           /* headings + dark text */
+  --muted: #5b5b66;         /* body / secondary text */
+  --line: #e7e7ee;          /* borders + dividers */
+
+  --panel: #eaf3fb;         /* pale-blue section panels / cards */
+  --panel-2: #eef4fc;
+  --white: #ffffff;
+
+  --green: #22b27a;         /* comparison check */
+  --red: #ef4b4b;           /* comparison cross */
+
+  --font-display: 'Poppins', system-ui, -apple-system, sans-serif;
+  --font-body: 'Inter', system-ui, -apple-system, sans-serif;
+
+  --maxw: 1140px;
+  --radius: 16px;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: var(--font-body);
+  color: var(--ink);
+  background: var(--white);
+  -webkit-font-smoothing: antialiased;
+}
+
+button {
+  font-family: inherit;
+  cursor: pointer;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+.container {
+  max-width: var(--maxw);
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+/* Shared section heading used across the three sections */
+.section-title {
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 36px;
+  line-height: 1.2;
+  text-align: center;
+  margin: 0 0 40px;
+}
+
+@media (max-width: 640px) {
+  .section-title {
+    font-size: 26px;
+    margin-bottom: 28px;
+  }
+}

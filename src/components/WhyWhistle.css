@@ -1,0 +1,75 @@
+.why {
+  padding: 72px 0;
+  background: var(--white);
+}
+
+.why__grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 24px;
+}
+
+.why-card {
+  background: var(--panel);
+  border-radius: var(--radius);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+/* Task C: hover interaction, consistent with the design's soft visual language */
+.why-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 16px 32px rgba(122, 69, 194, 0.12);
+}
+
+.why-card__media {
+  aspect-ratio: 4 / 3;
+  overflow: hidden;
+}
+
+.why-card__media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.3s ease;
+}
+
+.why-card:hover .why-card__media img {
+  transform: scale(1.04);
+}
+
+.why-card__body {
+  padding: 20px;
+}
+
+.why-card__title {
+  font-family: var(--font-display);
+  font-weight: 600;
+  font-size: 17px;
+  margin: 0 0 8px;
+  color: var(--ink);
+}
+
+.why-card__desc {
+  margin: 0;
+  font-size: 14px;
+  line-height: 1.55;
+  color: var(--muted);
+}
+
+@media (max-width: 900px) {
+  .why__grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 560px) {
+  .why {
+    padding: 48px 0;
+  }
+  .why__grid {
+    grid-template-columns: 1fr;
+  }
+}
